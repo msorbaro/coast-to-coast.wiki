@@ -1,6 +1,6 @@
 ## Synopsis of Idea
 
-We are planning on creating a polling app for Dartmouth students with the purpose of collecting valuable data about the thoughts and opinions of the Dartmouth student community. 
+We are planning on creating a polling app for Dartmouth students with the purpose of allowing any community member to collect valuable data about the thoughts and opinions of the Dartmouth student community. 
 
 ## Feature Spec
 
