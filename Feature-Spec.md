@@ -14,3 +14,5 @@ General Features:
 * Limit number of polls a user can pose in some time period
 * Be able to have poll expire in set amount of time 
 * Way to view advanced poll data after responding to the poll (i.e. more informative results section)
+* Question Type (categories: academic, personal, greek-life)
+* Filter based on poll question type
