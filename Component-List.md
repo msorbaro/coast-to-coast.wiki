@@ -1,8 +1,9 @@
-* Input Poll (with submit button)
-   * Question
-   * Multiple Choice Component
+* **PollComponent** (each individual poll)
+   * **PollQuestion** (Question we are asking)
+   * **PollChoices** (component that holds all answer choices)
      * Each Choice is its own component
-   * Question Category
-* Each Poll is its own component
+   * **PollCategory** (labels which categories poll can fall under)
+   * **PollTimeLimit** (time limit of poll)
+   * **PollUser** (user who submitted poll- will eventually be hidden)
 
 
