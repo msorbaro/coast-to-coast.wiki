@@ -7,9 +7,10 @@ Thursday (4/23)
 
 Tuesday (4/28)
 * User Authentication/User Profile Done
-* Input Poll/ Poll Board Done (drop-down lists for categories, time limit)
+* Input Poll/ Poll Board Done (libraries for surveys) (drop-down lists for categories, time limit)
 * Routing Done
 * Basic Styling Done 
+* Basic Data Visualizations 
 
 Thursday (4/30)
 * Nuances of Voting (ensuring no repeat voters, seeing results after voting) 
