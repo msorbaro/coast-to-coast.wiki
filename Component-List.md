@@ -6,7 +6,7 @@
      * `PollCategory` (labels which categories poll can fall under)
        * Each Category is its own component
      * `PollTimeLimit` (time limit of poll)
-      * Drop Down Lists 
+        * Drop Down Lists 
      * `PollUser` (user who submitted poll- will eventually be hidden)
 * Profile 
    * My polls 
