@@ -7,5 +7,13 @@
    * `PollTimeLimit` (time limit of poll)
       * Drop Down Lists 
    * `PollUser` (user who submitted poll- will eventually be hidden)
+* Profile 
+   * My polls 
+     * Polls the user has posted
+     * Polls the user is following 
+   * Account Information
+     * Username
+     * Password
+     * Email 
 
 
